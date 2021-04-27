@@ -1,15 +1,13 @@
 # URL
 - / (root)
   - /authors
-    - /[a, ka, sa, ta, na, ha, ma, ya, ra, wa, others] : 著者索引ページ 
-  - /author
+    - /index/[a, ka, sa, ta, na, ha, ma, ya, ra, wa, others] : 著者索引ページ 
     - /[author_id] : 著者個別ページ
 
   - /books
-    - /[a, ka, sa, ta, na, ha, ma, ya, ra, wa, others] : 作品索引ページ 
+    - /index/[a, ka, sa, ta, na, ha, ma, ya, ra, wa, others] : 作品索引ページ 
     - /new : 新着作品
     - /popular : 定番作品
-  - /book
     - [book_id] 本カード
 
 # TBD
